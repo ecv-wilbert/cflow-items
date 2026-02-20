@@ -45,12 +45,7 @@ Only these top-level items are truly empty (no files inside at all):
 ### CFLOW_HIGH
 
 - `1_IT_Report_Request`
-- `2_CAPEX_Budgeted`
-- `2_Material_Evaluation_Request_(MER)`
-- `2_RPT_Tax`
-- `2_Supplier_and_Employee_BP_Request`
 
 ### CFLOW_LOW
 
 - `1_Security_Bank_Liquidation_(SBL)_Sales`
-- `3_Weekly_Expense_Report_(WER)_Domestic_Sales`

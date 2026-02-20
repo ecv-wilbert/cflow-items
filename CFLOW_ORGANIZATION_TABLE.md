@@ -41,7 +41,7 @@
 - BRD2 images: `Documents/IMAGES/BRD2/`
 
 ## Not Updated References
-- Shared source placeholder: `Documents/Sprint 3_User Stories_UPDATED.xlsx`
+- Shared source placeholder: `Documents/Sprint_3_User_Stories_UPDATED.xlsx`
 
 ## BRD1 Image Transfer Update
 - BRD1 images were distributed to workflow folders under each item BRD1 Images path.
