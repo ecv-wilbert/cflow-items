@@ -36,3 +36,21 @@ Use this file when scripts/bookmarks still reference old folder names.
 - `CFLOW_ORGANIZATION_TABLE.md` - workflow-level organization mapping
 - `CFLOW_REMAINING_IMAGES/BRD1_UNMAPPED_CATEGORIZED/CATEGORIZATION_INDEX.md` - BRD1 outside categorization
 - `CFLOW_REMAINING_IMAGES/BRD2_UNMAPPED_CATEGORIZED/CATEGORIZATION_INDEX.md` - BRD2 outside categorization
+
+## Empty Top-Level Items Check
+
+Rechecked with your rule: images + BRDs + any file all count.  
+Only these top-level items are truly empty (no files inside at all):
+
+### CFLOW_HIGH
+
+- `1_IT_Report_Request`
+- `2_CAPEX_Budgeted`
+- `2_Material_Evaluation_Request_(MER)`
+- `2_RPT_Tax`
+- `2_Supplier_and_Employee_BP_Request`
+
+### CFLOW_LOW
+
+- `1_Security_Bank_Liquidation_(SBL)_Sales`
+- `3_Weekly_Expense_Report_(WER)_Domestic_Sales`
